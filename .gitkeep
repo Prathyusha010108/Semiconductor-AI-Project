@@ -1,0 +1,6 @@
+New-Item -ItemType File -Path api\.gitkeep
+New-Item -ItemType File -Path data\.gitkeep
+New-Item -ItemType File -Path docs\.gitkeep
+New-Item -ItemType File -Path models\.gitkeep
+New-Item -ItemType File -Path notebooks\.gitkeep
+New-Item -ItemType File -Path rag\.gitkeep
