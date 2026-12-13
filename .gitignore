@@ -1,0 +1,19 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files
+*.pkl
+*.csv
+*.zip
+
+# Temporary files
+*.log
+.DS_Store
+
+# Secrets
+.env
