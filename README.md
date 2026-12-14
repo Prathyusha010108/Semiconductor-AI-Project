@@ -1,91 +1,141 @@
 # AI-Powered Wafer Defect and Process Intelligence System
 
-## Project Overview
-This project explores AI techniques for semiconductor wafer defect classification and process intelligence using historical wafer datasets.
+## 1. Project Overview
 
-## Technologies
+The **AI-Powered Wafer Defect and Process Intelligence System** is an experimental AI-based project designed to explore semiconductor wafer defect classification and manufacturing process data analysis.
+
+The system combines deep learning, machine learning, document retrieval, and API integration to support wafer defect analysis and semiconductor knowledge retrieval.
+
+## 2. Project Objectives
+
+- Classify semiconductor wafer defect patterns using a Convolutional Neural Network (CNN).
+- Analyze semiconductor manufacturing process data using machine learning techniques.
+- Develop a semiconductor knowledge retrieval system.
+- Integrate the trained CNN model with a FastAPI backend for local predictions.
+
+## 3. Technologies Used
+
 - Python
-- Scikit-learn
 - TensorFlow / Keras
-- PyTorch
-- Hugging Face Transformers
-- LangChain and FAISS
+- ONNX Runtime
+- NumPy
+- Pandas
+- Scikit-learn
 - FastAPI
+- Uvicorn
+- Pillow
+- Google Colab
+- Git and GitHub
 
-## Project Modules
+## 4. Project Modules
 
-### 1. Machine Learning
-- SECOM dataset analysis
-- Data preprocessing and missing-value handling
-- Process anomaly and defect prediction experiments
+### Module 1: Machine Learning – SECOM Analysis
 
-### 2. Deep Learning
-- WM-811K wafer map dataset
-- CNN-based wafer defect classification
-- TensorFlow and PyTorch exploration
+- Used the SECOM semiconductor manufacturing dataset.
+- Performed data preprocessing and missing-value analysis.
+- Studied class imbalance between pass and fail records.
+- Experimented with Random Forest and Logistic Regression.
+- Evaluated model performance using classification metrics.
 
-### 3. Generative AI and Document Retrieval
-- Semiconductor knowledge documents
-- Keyword-based document retrieval
-- Question-based information retrieval
-- Source document identification
+### Module 2: Deep Learning – Wafer Defect Classification
 
-### 4. Backend
-- FastAPI application
-- Wafer image upload and validation endpoints
+- Used the WM-811K wafer map dataset.
+- Preprocessed wafer maps into 64 × 64 grayscale images.
+- Developed a CNN model for wafer defect classification.
+- Classified eight wafer defect categories.
+- Evaluated the model using test data.
 
-## Current Status
-- SECOM dataset preprocessing and process analysis completed.
-- CNN model trained on the WM-811K wafer map dataset.
-- CNN model saved in the models folder.
-- Keyword-based semiconductor document retrieval implemented and tested.
-- FastAPI backend created.
-- Wafer image upload and validation tested successfully.
-- Local CNN prediction integration pending due to a TensorFlow environment issue.
-## Note
-This is an experimental project using historical datasets. It is not a production semiconductor manufacturing system.
-## How to Run the Backend
+**Test accuracy: Approximately 88.3%.**
 
-1. Open the project folder in VS Code.
-2. Activate the Python virtual environment.
-3. Install the required dependencies.
-4. Run the FastAPI application:
+Defect categories:
+1. Center
+2. Donut
+3. Edge-Loc
+4. Edge-Ring
+5. Loc
+6. Near-full
+7. Random
+8. Scratch
 
-   python -m uvicorn api.main:app --reload
+### Module 3: Semiconductor Knowledge Retrieval
 
-5. Open the API documentation:
+- Created semiconductor knowledge documents.
+- Implemented keyword-based document retrieval.
+- Retrieved relevant information based on user questions.
+- Identified the source document containing relevant information.
 
-   http://127.0.0.1:8000/docs
+**Note:** The current implementation is a basic keyword-based retrieval prototype, not a complete generative RAG system.
 
-The image upload endpoint can be tested through the API documentation.
+### Module 4: FastAPI Backend and Model Integration
 
-Note: Local CNN inference is not yet available.
-## Limitations
-- The document retrieval module uses keyword matching, not a generative language model.
-- CNN training was completed in Google Colab.
-- Local CNN prediction through FastAPI is not yet working.
-- Process analysis uses historical SECOM data and is experimental.
-- This project is an academic prototype, not a production manufacturing system.
-## Docker Configuration
+- Developed a FastAPI backend.
+- Implemented API endpoints for health checks and model status.
+- Added wafer image upload and validation.
+- Converted the trained Keras model into ONNX format.
+- Integrated ONNX Runtime for local model inference.
+- Implemented wafer defect prediction through the API.
 
-The project includes Docker configuration files for containerization.
+## 5. System Architecture
 
-### Files
-- `Dockerfile` – Defines the Python environment and starts the FastAPI server.
-- `.dockerignore` – Excludes unnecessary files from the Docker build.
-- `requirements.txt` – Lists the required Python packages.
+The project follows this general workflow:
 
-### Build and Run
+1. Wafer map dataset is used for CNN training.
+2. The trained CNN model is converted into ONNX format.
+3. FastAPI receives wafer images from users.
+4. Uploaded images are preprocessed into 64 × 64 grayscale inputs.
+5. ONNX Runtime performs model inference.
+6. The API returns the predicted defect category and confidence score.
 
-After installing Docker:
+## 6. Model Performance
 
-```bash
-docker build -t semiconductor-ai .
-docker run -p 8000:8000 semiconductor-ai
+The CNN model achieved approximately **88.3% test accuracy** on the wafer defect classification task.
+
+A local API prediction was successfully tested through Swagger:
+
+- Predicted defect: Loc
+- Confidence: 98.98%
+- HTTP response: 200 OK
+
+The confidence value represents the model output for that particular image and does not guarantee prediction correctness.
+
+## 7. Project Structure
+
+```text
+Semiconductor_AI_Project/
+│
+├── api/
+│   └── main.py
+│
+├── data/
+│   └── sample_wafer.png
+│
+├── docs/
+│
+├── models/
+│   ├── wafer_defect_cnn.keras
+│   └── wafer_defect_cnn.onnx
+│
+├── notebooks/
+│
+├── rag/
+│   ├── knowledge_docs/
+│   └── rag_assistant.py
+│
+├── Dockerfile
+├── .dockerignore
+├── requirements.txt
+└── README.md
 ```
 
-Access the API documentation at:
+## 8. Installation and Execution
 
-`http://localhost:8000/docs`
+### Prerequisites
 
-**Status:** Docker configuration created. Image building and container execution are pending.
+- Python
+- Visual Studio Code
+- Required Python packages
+
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/Prathyusha010108/Semiconductor-AI
