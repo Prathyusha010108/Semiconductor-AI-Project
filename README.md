@@ -66,3 +66,26 @@ Note: Local CNN inference is not yet available.
 - Local CNN prediction through FastAPI is not yet working.
 - Process analysis uses historical SECOM data and is experimental.
 - This project is an academic prototype, not a production manufacturing system.
+## Docker Configuration
+
+The project includes Docker configuration files for containerization.
+
+### Files
+- `Dockerfile` – Defines the Python environment and starts the FastAPI server.
+- `.dockerignore` – Excludes unnecessary files from the Docker build.
+- `requirements.txt` – Lists the required Python packages.
+
+### Build and Run
+
+After installing Docker:
+
+```bash
+docker build -t semiconductor-ai .
+docker run -p 8000:8000 semiconductor-ai
+```
+
+Access the API documentation at:
+
+`http://localhost:8000/docs`
+
+**Status:** Docker configuration created. Image building and container execution are pending.
