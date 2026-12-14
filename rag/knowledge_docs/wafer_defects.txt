@@ -1,0 +1,44 @@
+# Semiconductor Wafer Defects
+
+## 1. What is a Semiconductor Wafer?
+A semiconductor wafer is a thin slice of silicon used to manufacture integrated circuits and microchips. Many electronic components are fabricated on a single wafer.
+
+## 2. What is a Wafer Defect?
+A wafer defect is an unwanted irregularity or problem that occurs during semiconductor manufacturing. Defects can affect chip performance, reliability, and manufacturing yield.
+
+## 3. Common Types of Wafer Defects
+
+### Center
+A defect pattern concentrated around the center region of the wafer.
+
+### Donut
+A circular defect pattern with defects distributed in a ring-like region.
+
+### Edge-Loc
+Localized defects found near the outer edge of the wafer.
+
+### Edge-Ring
+A ring-shaped defect pattern around the wafer boundary.
+
+### Loc
+Localized defects appearing in a particular region of the wafer.
+
+### Near-Full
+A pattern in which defects are distributed across most of the wafer.
+
+### Random
+Defects appearing irregularly without a clear spatial pattern.
+
+### Scratch
+A line-like defect pattern across the wafer surface.
+
+## 4. Importance of Wafer Defect Classification
+Wafer defect classification helps manufacturers understand defect patterns, investigate possible process issues, and improve manufacturing quality.
+
+## 5. Role of Artificial Intelligence
+Machine learning and deep learning can analyze wafer-map images and identify patterns associated with different defect categories.
+
+Convolutional Neural Networks (CNNs) are commonly used for image classification because they can learn spatial features from images.
+
+## 6. Project Application
+This project uses the WM-811K wafer-map dataset to experiment with CNN-based classification of eight wafer defect categories.

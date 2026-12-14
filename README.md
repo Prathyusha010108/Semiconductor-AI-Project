@@ -24,22 +24,45 @@ This project explores AI techniques for semiconductor wafer defect classificatio
 - CNN-based wafer defect classification
 - TensorFlow and PyTorch exploration
 
-### 3. Generative AI and RAG
-- Hugging Face Transformers
-- Document retrieval using FAISS
-- LangChain-based question-answering prototype
+### 3. Generative AI and Document Retrieval
+- Semiconductor knowledge documents
+- Keyword-based document retrieval
+- Question-based information retrieval
+- Source document identification
 
 ### 4. Backend
 - FastAPI application
 - Wafer image upload and validation endpoints
 
 ## Current Status
-- Dataset preprocessing completed.
-- CNN model trained and saved.
-- PyTorch model trained and saved.
-- Initial RAG prototype implemented.
-- FastAPI backend created and image upload tested.
-- CNN-to-FastAPI integration is pending.
-
+- SECOM dataset preprocessing and process analysis completed.
+- CNN model trained on the WM-811K wafer map dataset.
+- CNN model saved in the models folder.
+- Keyword-based semiconductor document retrieval implemented and tested.
+- FastAPI backend created.
+- Wafer image upload and validation tested successfully.
+- Local CNN prediction integration pending due to a TensorFlow environment issue.
 ## Note
 This is an experimental project using historical datasets. It is not a production semiconductor manufacturing system.
+## How to Run the Backend
+
+1. Open the project folder in VS Code.
+2. Activate the Python virtual environment.
+3. Install the required dependencies.
+4. Run the FastAPI application:
+
+   python -m uvicorn api.main:app --reload
+
+5. Open the API documentation:
+
+   http://127.0.0.1:8000/docs
+
+The image upload endpoint can be tested through the API documentation.
+
+Note: Local CNN inference is not yet available.
+## Limitations
+- The document retrieval module uses keyword matching, not a generative language model.
+- CNN training was completed in Google Colab.
+- Local CNN prediction through FastAPI is not yet working.
+- Process analysis uses historical SECOM data and is experimental.
+- This project is an academic prototype, not a production manufacturing system.

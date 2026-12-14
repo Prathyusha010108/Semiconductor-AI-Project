@@ -1,0 +1,40 @@
+# Semiconductor Basics
+
+## 1. What is a Semiconductor?
+A semiconductor is a material whose electrical conductivity lies between that of a conductor and an insulator.
+
+Silicon is one of the most widely used semiconductor materials in the electronics industry.
+
+## 2. What is an Integrated Circuit?
+An integrated circuit (IC) is a small electronic circuit containing components such as transistors, resistors, and capacitors fabricated on a semiconductor material.
+
+## 3. What is Silicon?
+Silicon is a chemical element widely used to manufacture semiconductor devices because its electrical properties can be controlled through doping.
+
+## 4. What is Doping?
+Doping is the process of intentionally adding small amounts of impurities to a semiconductor to change its electrical conductivity.
+
+The two main types are:
+- N-type semiconductor: Contains donor impurities that provide additional electrons.
+- P-type semiconductor: Contains acceptor impurities that create holes.
+
+## 5. What is a Transistor?
+A transistor is a semiconductor device used to control or amplify electrical signals. Transistors are essential building blocks of modern processors and memory devices.
+
+## 6. What is Semiconductor Manufacturing?
+Semiconductor manufacturing involves multiple processes used to create integrated circuits on silicon wafers.
+
+Common stages include:
+- Wafer preparation
+- Photolithography
+- Etching
+- Deposition
+- Doping
+- Inspection and testing
+- Packaging
+
+## 7. What is Manufacturing Yield?
+Manufacturing yield is the proportion of manufactured devices that meet the required quality and performance specifications.
+
+## 8. Role of AI in Semiconductor Manufacturing
+Artificial intelligence can help analyze manufacturing data, identify patterns, classify defects, and support quality monitoring.
